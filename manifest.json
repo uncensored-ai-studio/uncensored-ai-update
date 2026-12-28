@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "2.5.1",
-  "apkUrl": "https://github.com/eddoaugest3-oss/uncensored-ai-update/releases/download/v2.5.1/uncensored-ai-v251.apk",
-  "sha256": "e984b567b9710ac199f970316a5cb9ae6036e772a1f9436f60a486cd072f46dd",
+  "versionCode": 16,
+  "versionName": "2.5.2",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.5.2/uncensored-ai-v252.apk",
+  "sha256": "37a5a31687184e5b5bb61b3bb92f0529678f4319549bb08edbee6d22ad7cfe5f",
   "mandatory": false,
-  "notes": "Alamat update resmi tertanam, tidak perlu tempel manual.",
-  "signature": "MEUCICIzb0CQ0VAnO0J/mgJqXGUskgP25vB/Tfbv2b9OuAscAiEAzusWiMBY7V21Vz0sloNgoXXK5wuEC+uYULwDV2d8Cdg="
+  "notes": "Alamat update resmi baru.",
+  "signature": "MEUCIQD9YKxRkHKg87ubK2EwgUK0f8nWbvu+Ex9FWT1Pj343ggIgfTh+M40oJVoa18J9WBR9CXpIorxC67+B5cnIu3k4igU="
 }
