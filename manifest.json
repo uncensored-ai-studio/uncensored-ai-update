@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "2.7.7",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.7/uncensored-ai-v277.apk",
-  "sha256": "a6761233e877571452533d2105d2ebdcdf65afaa428deff00293cc55e2d2473c",
+  "versionCode": 37,
+  "versionName": "2.7.8",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.8/uncensored-ai-v278.apk",
+  "sha256": "853f475274b79eccf234baea9b33cac45f392d403f1d20bddec77de4e098614c",
   "mandatory": false,
-  "notes": "Perbaikan prompt hilang saat ganti mesin dan posisi scroll.",
-  "signature": "MEUCIDFEzpRidb3/T2VNkM0fyJ7kCSuaVhhao/lagXyQpdYiAiEA4dfrxtxUEEpTOdJB0itS5taYX51iKNjX6R3Hy6k9mJQ="
+  "notes": "Pemilih foto langsung galeri HP.",
+  "signature": "MEYCIQC8kJDfTlKDw4OL4EX0IFuIvHkFL4AIO6MFqysQacE+AwIhANeMuJgDlsTTFXBR5NxHZRtzgXyiUz8m7LlfBvicDW7a"
 }
