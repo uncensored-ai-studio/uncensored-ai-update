@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "2.6.5",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.6.5/uncensored-ai-v265.apk",
-  "sha256": "cc7bcdebffbc27e9262a7385deaa43e13110f3b6706ad269cdcf2161f57daf11",
+  "versionCode": 25,
+  "versionName": "2.6.6",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.6.6/uncensored-ai-v266.apk",
+  "sha256": "14d9426cd95ed41b684216c0ad54cd1065805c68a2fa5d4843811cccb4da0973",
   "mandatory": false,
-  "notes": "Model AI muka Korea.",
-  "signature": "MEYCIQC+yV9aPYKL1/Zle672ozSnAS5iJbjPD6gEk48TaWpu1AIhAJGhkDbpf+ClnkzfZcXgsDo0RBgtLX3+7dUfXq4120VX"
+  "notes": "Tiru pose opsi 1 normal.",
+  "signature": "MEUCIQCvi8tz1hf9nDgxlqZuO+XXaRYc7eryEdNUF7Vkuhlc7QIgROnucCwN5Cq7Unm23sg6qgQajNmjiPq0B5nPSdBnTzQ="
 }
