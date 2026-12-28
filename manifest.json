@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "2.7.0",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.0/uncensored-ai-v270.apk",
-  "sha256": "72599d13775f14e7793af3f5b0038bfcec6ab7c18cf36935a5c35effda825356",
+  "versionCode": 30,
+  "versionName": "2.7.1",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.1/uncensored-ai-v271.apk",
+  "sha256": "f943ff623a384ae35c5433fb7ea822581d1f84fe97697d886a54dcc4332df4e7",
   "mandatory": false,
-  "notes": "Kunci aplikasi dan perbaikan tombol aturan 21+.",
-  "signature": "MEQCIC26XSSDj0EWxeMJQHR+X0GN9soByA4cezVJ7YPz8DauAiAhqZOZLx7xxn562gNd99XrSoxiFPkJhIN3+iszW7C87A=="
+  "notes": "Preset muka Original dan body-lock baru.",
+  "signature": "MEUCIQCv9eiGOri0E125DgA1H2s73NBeDObJAb/jdmPQw4FgsQIgTGitka8AtiKG7qYMu+aZYCZqNhkzUllu8/Pw3W0rXtU="
 }
