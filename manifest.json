@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "2.7.6",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.6/uncensored-ai-v276.apk",
-  "sha256": "ce9c4edad00c61a6c3a3228eab353da3388b141b3a241f8e48ada83274ddef73",
+  "versionCode": 36,
+  "versionName": "2.7.7",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.7/uncensored-ai-v277.apk",
+  "sha256": "a6761233e877571452533d2105d2ebdcdf65afaa428deff00293cc55e2d2473c",
   "mandatory": false,
-  "notes": "Bahasa Indonesia dan Inggris.",
-  "signature": "MEQCICcinWqweuNKBFauztfUcz/73kQDwp3ZQrm/Z3Lyi2UuAiBY1qpY6i1SIhs+i9RzbjaR910tuyS+FiEx+Wxm5ZVZkQ=="
+  "notes": "Perbaikan prompt hilang saat ganti mesin dan posisi scroll.",
+  "signature": "MEUCIDFEzpRidb3/T2VNkM0fyJ7kCSuaVhhao/lagXyQpdYiAiEA4dfrxtxUEEpTOdJB0itS5taYX51iKNjX6R3Hy6k9mJQ="
 }
