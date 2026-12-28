@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "2.7.3",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.3/uncensored-ai-v273.apk",
-  "sha256": "b5a006c3a582607e120933acb3c9852b72481faf292555090b7fe57ff700ee65",
+  "versionCode": 33,
+  "versionName": "2.7.4",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.4/uncensored-ai-v274.apk",
+  "sha256": "63999490411924f13c932dc729dc5664f3c12b841a60fd8c26c01c4c56de84b8",
   "mandatory": false,
-  "notes": "Perbaikan upload foto acuan.",
-  "signature": "MEUCIHs5OAr0/TazcsgCrweUG6G4CgkIh9lvp0DToCw7G96fAiEA2PQpxw4P1YyiKfAi+pAsTky8MwWOYrF74PnN631X04Q="
+  "notes": "Model tampak depan 1 foto.",
+  "signature": "MEUCIQC112Nte9I43SsvbXNZBaS8exKWIk1YpzJwLT33E5K9nQIgZFyTmXQWl3/isCBwfJ5iLTuKllGcFQMgPYzDLzBSwfU="
 }
