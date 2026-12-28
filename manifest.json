@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "2.7.5",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.5/uncensored-ai-v275.apk",
-  "sha256": "6a545d2f9a8b6f13dbfaf0e1f05cd7d8d1c60e31906723c41f4e2770cf09644e",
+  "versionCode": 35,
+  "versionName": "2.7.6",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.6/uncensored-ai-v276.apk",
+  "sha256": "ce9c4edad00c61a6c3a3228eab353da3388b141b3a241f8e48ada83274ddef73",
   "mandatory": false,
-  "notes": "Reference to video.",
-  "signature": "MEYCIQDQ4+sQxLS7lCFV1LVpGxiGHNPRGGZlIXLTKIDlMOdRtQIhALA/gE9Fk5e38JbDlfJn0gtH0uk/ET68wwgEYXOoG+54"
+  "notes": "Bahasa Indonesia dan Inggris.",
+  "signature": "MEQCICcinWqweuNKBFauztfUcz/73kQDwp3ZQrm/Z3Lyi2UuAiBY1qpY6i1SIhs+i9RzbjaR910tuyS+FiEx+Wxm5ZVZkQ=="
 }
