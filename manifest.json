@@ -1,0 +1,9 @@
+{
+  "versionCode": 14,
+  "versionName": "2.5.0",
+  "apkUrl": "https://github.com/eddoaugest3-oss/uncensored-ai-update/releases/download/v2.5.0/uncensored-ai-v250.apk",
+  "sha256": "5c0a6285e125cd953eaf64227eecd1dea05cc5e93f7a2910d8b48bcb87fb27c9",
+  "mandatory": false,
+  "notes": "UNCENSORED_AI 2.5.0 Black & Orange, gerbang 21+, auto-update.",
+  "signature": "MEQCIDtl9eMCwdytnsiYDYSzH1stfhVyX4ZKV0OoiVNhQyAKAiBw7DS64XqbmtlJ8dCemJiTP4WUzUNLJv3R5H0CAnqxgg=="
+}
