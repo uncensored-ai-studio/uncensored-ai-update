@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "2.6.8",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.6.8/uncensored-ai-v268.apk",
-  "sha256": "4cb9a5b52bec5682baf5c8e48cb3a55460ec954f3bcf45d27d43978ff2daec50",
+  "versionCode": 29,
+  "versionName": "2.7.0",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.7.0/uncensored-ai-v270.apk",
+  "sha256": "72599d13775f14e7793af3f5b0038bfcec6ab7c18cf36935a5c35effda825356",
   "mandatory": false,
-  "notes": "Aturan khusus PROMPT 21+.",
-  "signature": "MEYCIQC8QaIYsaKICzkUU2/c7ifSV83KSf7KnwREbSb1h0S7NgIhAKQh0K+XOqdQM63FiKh6BMliMPdCRDhUZRDjRTpen0Lo"
+  "notes": "Kunci aplikasi dan perbaikan tombol aturan 21+.",
+  "signature": "MEQCIC26XSSDj0EWxeMJQHR+X0GN9soByA4cezVJ7YPz8DauAiAhqZOZLx7xxn562gNd99XrSoxiFPkJhIN3+iszW7C87A=="
 }
