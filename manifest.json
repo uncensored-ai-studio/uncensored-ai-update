@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "2.6.3",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.6.3/uncensored-ai-v263.apk",
-  "sha256": "3432443dd0070b6c613db151af847a482587e701ca9a9dee520af3ef8d97d31d",
+  "versionCode": 24,
+  "versionName": "2.6.5",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.6.5/uncensored-ai-v265.apk",
+  "sha256": "cc7bcdebffbc27e9262a7385deaa43e13110f3b6706ad269cdcf2161f57daf11",
   "mandatory": false,
-  "notes": "Model AI muka Rusia.",
-  "signature": "MEYCIQD201Zss9INYYkXfg1k+I6DKqEhCisdTusbitWpCHOSXwIhANPRXrm0V3djvu2bYLo1FRGTzyfZenO/KUMNt52YbZ7H"
+  "notes": "Model AI muka Korea.",
+  "signature": "MEYCIQC+yV9aPYKL1/Zle672ozSnAS5iJbjPD6gEk48TaWpu1AIhAJGhkDbpf+ClnkzfZcXgsDo0RBgtLX3+7dUfXq4120VX"
 }
