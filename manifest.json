@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "2.6.6",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.6.6/uncensored-ai-v266.apk",
-  "sha256": "14d9426cd95ed41b684216c0ad54cd1065805c68a2fa5d4843811cccb4da0973",
+  "versionCode": 26,
+  "versionName": "2.6.7",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.6.7/uncensored-ai-v267.apk",
+  "sha256": "a1ad9a513162bf72f0c4787cc8d9d321e4c61a5aa0a114e142e41b955336d1e3",
   "mandatory": false,
-  "notes": "Tiru pose opsi 1 normal.",
-  "signature": "MEUCIQCvi8tz1hf9nDgxlqZuO+XXaRYc7eryEdNUF7Vkuhlc7QIgROnucCwN5Cq7Unm23sg6qgQajNmjiPq0B5nPSdBnTzQ="
+  "notes": "Tiru pose opsi 2 upnormal.",
+  "signature": "MEQCIFpjWLegUbgzdgC80upJGMmiCKyPcDIkYloSsQu5yKtyAiA7FVPvs01P/DzP52uPLmTPKKzCjuPDKk4U2nPpGP4iHg=="
 }
