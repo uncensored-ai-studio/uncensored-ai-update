@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "2.6.1",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.6.1/uncensored-ai-v261.apk",
-  "sha256": "048e85d64cecc279cd21e5fb989101e688b509eb034771935db28e9ef48f8a1b",
+  "versionCode": 21,
+  "versionName": "2.6.2",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.6.2/uncensored-ai-v262.apk",
+  "sha256": "50efbdf809f41d1dd7da4bbd51ac7cb8a86ef4fc21e1a57268ac8f43d49affdc",
   "mandatory": false,
-  "notes": "Prompt model AI.",
-  "signature": "MEUCIQDmazB2TVBgLWPHkze6md6yat/2ifugHDJBwBq2Kd0u5QIgVlHsen4Fq/341Cy/Kxq9Zc3CjDLPh0FMTFXKQxmxjX0="
+  "notes": "Model AI muka Arab.",
+  "signature": "MEUCIQDSQeeR00Qv8TQqrsDYD97AkNMU3Zb8MISVcWegBzCQnAIgbhcp63GaDE6JCgJMb0G197RTCkgUFsE8bU3fVHQXThg="
 }
