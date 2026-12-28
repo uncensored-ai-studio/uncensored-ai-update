@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5.2",
-  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.5.2/uncensored-ai-v252.apk",
-  "sha256": "37a5a31687184e5b5bb61b3bb92f0529678f4319549bb08edbee6d22ad7cfe5f",
+  "versionCode": 17,
+  "versionName": "2.5.3",
+  "apkUrl": "https://github.com/uncensored-ai-studio/uncensored-ai-update/releases/download/v2.5.3/uncensored-ai-v253.apk",
+  "sha256": "a10288ae04f573880131bb2de6a153415e8e116669afb366176ce6d6281cdc4b",
   "mandatory": false,
-  "notes": "Alamat update resmi baru.",
-  "signature": "MEUCIQD9YKxRkHKg87ubK2EwgUK0f8nWbvu+Ex9FWT1Pj343ggIgfTh+M40oJVoa18J9WBR9CXpIorxC67+B5cnIu3k4igU="
+  "notes": "Alamat update permanen.",
+  "signature": "MEYCIQDV8+4k8KWVH7m3g+nxudO1CH0wsSFhRRL4HPPyDn2LsQIhAIxC3HDrJoZxO+DGDl/gX5LVb1InPqjQXWP8bheKrkK8"
 }
